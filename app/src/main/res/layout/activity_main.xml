@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    android:background="#F5F5F5">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Header -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:gravity="center"
+            android:text="Tối ưu Đồ họa"
+            android:textColor="#6200EE"
+            android:textSize="28sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Các kỹ thuật tối ưu hiệu suất đồ họa Android"
+            android:textSize="14sp"
+            android:textColor="#666666"
+            android:gravity="center"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- Module 1: Layout Optimization -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="4dp">
+
+            <Button
+                android:id="@+id/btnLayoutOptimization"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="1. Tối ưu Layout"
+                android:textSize="16sp"
+                android:textColor="@android:color/white"
+                android:background="@drawable/btn_gradient_purple"
+                android:padding="20dp"
+                android:textAllCaps="false"/>
+
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Module 2: Overdraw -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="4dp">
+
+            <Button
+                android:id="@+id/btnOverdraw"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="2. Overdraw (Vẽ chồng)"
+                android:textSize="16sp"
+                android:textColor="@android:color/white"
+                android:background="@drawable/btn_gradient_blue"
+                android:padding="20dp"
+                android:textAllCaps="false"/>
+
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Module 3: Jank Detection -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="4dp">
+
+            <Button
+                android:id="@+id/btnJank"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="3. Jank Detection (Phát hiện giật)"
+                android:textSize="16sp"
+                android:textColor="@android:color/white"
+                android:background="@drawable/btn_gradient_orange"
+                android:padding="20dp"
+                android:textAllCaps="false"/>
+
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Module 4: OpenGL ES -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="4dp">
+
+            <Button
+                android:id="@+id/btnOpenGL"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="4. OpenGL ES"
+                android:textSize="16sp"
+                android:textColor="@android:color/white"
+                android:background="@drawable/btn_gradient_green"
+                android:padding="20dp"
+                android:textAllCaps="false"/>
+
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Module 5: Texture Compression -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="4dp">
+
+            <Button
+                android:id="@+id/btnTexture"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="5. Nén Texture"
+                android:textSize="16sp"
+                android:textColor="@android:color/white"
+                android:background="@drawable/btn_gradient_red"
+                android:padding="20dp"
+                android:textAllCaps="false"/>
+
+        </com.google.android.material.card.MaterialCardView>
+
+    </LinearLayout>
+</ScrollView>
